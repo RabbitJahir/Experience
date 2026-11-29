@@ -270,8 +270,8 @@ $Q(t+1) = D$
 |         1         |        1        |     0      |
 
 ### Characteristic Equation
-$ Q(t+1) = T' \cdot Q + T \cdot Q'$\
-$ Q(t+1) = T \oplus Q$
+$Q(t+1) = T' \cdot Q + T \cdot Q'$\
+$Q(t+1) = T \oplus Q$
 
 ### How standard T excitation table came
 
