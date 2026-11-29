@@ -269,7 +269,14 @@ $Q(t+1) = D$
 |         1         |        0        |     1      |
 |         1         |        1        |     0      |
 
-### Characteristic Equation
+### Kmap for Q(t+1)
+
+| | Q' | Q| 
+|:-:|:-:|:-:|
+| T' | 0 | 1 |
+| T | 1 | 0 |
+
+### Characteristic Equation using Kmap
 $Q(t+1) = T' \cdot Q + T \cdot Q'$\
 $Q(t+1) = T \oplus Q$
 
