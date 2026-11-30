@@ -68,11 +68,11 @@
 
 ### Setup
 - Puppy Setup
-  - -
+  - Menu manager (See and edit the menu items)
 - Package manager (Legacy)
   - -
 - Package manager (Synaptic)
-  - -
+  - Try searching for packets to download 
 - PupControl
   - -
 - Pupswap
@@ -198,41 +198,46 @@
 - PeasyScale
   - -
 - PupSnap
-  - -
+  - Take ss
 - ScreenLiner
   - -
 - Take a Gif!
   - -
 - Take a Shot!
-  - -
+  - Take SS with a timer
 
 ### Document
 - AbiWord
-  - -
+  - like microsoft word / libreoffice writer
 - CherryTree
   - -
 - Xournal++
-  - -
+  - free hand writing
+  - free hand, highlighter for pdf / documents
 - Xpad
   - -
 - ReText
-  - -
+  - document editor
+  - can preview .md easily
+  - download through synaptic packet manager
 - Geany
   - -
 - L3afpad
-  - -
+  - normal document editor
 - qpdfview
   - -
 - DocuPrint
   - -
 - Pdict
-  - -
+  - English Dictionary
 - PeasyPDF
   - -
 - mdview
   - -
 - puppyPDF
   - -
+- LibreOffice
+  - download through synaptic packet manager
 
 ### Business
 - ExpenseTracker
@@ -245,7 +250,11 @@
   - -
 
 ### Personal
-
+- Password Manager
+- OSMO
+- MagDock
+- Trans_Tray
+- Virtual Keyboard
 ### Network
 - Google Chrome
   - -
