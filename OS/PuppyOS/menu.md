@@ -5,13 +5,14 @@
 
 ### Desktop
 - Display Control
-  - -
+- - change screen  brightness and more types of color schemes (actually nide)
 - Display Layout (ARandR)
-  - -
+- -
 - Display Settings
   - -
 - JWMdesk
-  - -
+  - manage all gui aspects from here
+  - 
 - JWMdesk Theme Manager
   - -
 - Legacy Theme Tools
