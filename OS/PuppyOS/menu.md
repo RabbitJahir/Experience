@@ -83,6 +83,7 @@
   - SquashFS filesystem image.
   - Puppy Linux uses it to distribute and load collections of software for puppy to be lightweight
   - put anything.sfs in /mnt/home
+  - (https://distro.ibiblio.org/puppylinux/puppy-bookwormpup/BookwormPup64/10.0.12/devx_dpupbw64_10.0.12.sfs) needed to run   Cpp alongside g++ from packet manager 
 - Set default apps
   - -
 - CUPS print manager
