@@ -14,3 +14,4 @@
 | Yandex Mail|	@yandex.com|
 |Mailfence	|@mailfence.com|
 |Rakuten RakuMail|@rakumail.jp|
+| cutomizable, only if you own the domain(custom.com) | itsreal@custom.com |
