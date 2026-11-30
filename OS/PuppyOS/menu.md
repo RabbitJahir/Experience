@@ -4,6 +4,7 @@
 ---
 
 ### Desktop
+```md
 > - Display Control
 >   - change screen  brightness and more types of color schemes (actually nide)
 > - Display Layout (ARandR)
@@ -29,6 +30,7 @@
 >   - -
 > - Font viewer
 >   - -
+```
 
 ### System
 - Bluetooth Manager
