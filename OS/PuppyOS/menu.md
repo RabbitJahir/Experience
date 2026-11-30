@@ -80,7 +80,9 @@
 - QuickSetup
   - -
 - SFS-Load
-  - -
+  - SquashFS filesystem image.
+  - Puppy Linux uses it to distribute and load collections of software for puppy to be lightweight
+  - put anything.sfs in /mnt/home
 - Set default apps
   - -
 - CUPS print manager
