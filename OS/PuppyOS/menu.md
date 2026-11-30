@@ -5,13 +5,13 @@
 
 ### Desktop
 ```md
-> - Display Control
+> Display Control
 >   - change screen  brightness and more types of color schemes (actually nide)
-> - Display Layout (ARandR)
-> - -
-> - Display Settings
+> Display Layout (ARandR)
+>  - -
+> Display Settings
 >   - -
-> - JWMdesk
+> JWMdesk
 >   - manage all gui aspects from here
 >     - background, Icon themes, mouse themes, fonts, display/screen control
 >     - Puppy setup ( Date/Time, Language, Sound system, Internet)
