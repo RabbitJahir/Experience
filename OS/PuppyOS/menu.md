@@ -3,3 +3,334 @@
 
 ---
 
+### Desktop
+- Display Control
+  - -
+- Display Layout (ARandR)
+  - -
+- Display Settings
+  - -
+- JWMdesk
+  - -
+- JWMdesk Theme Manager
+  - -
+- Legacy Theme Tools
+  - -
+- PupClockset manager
+  - -
+- Xlock setup
+  - -
+- Chooselocale
+  - -
+- Font viewer
+  - -
+
+### System
+- Bluetooth Manager
+  - -
+- Boot manager
+  - -
+- Hardinfo
+  - -
+- IPInfo
+  - -
+- Neofetch
+  - -
+- Pup-Kview
+  - -
+- Pup-SysInfo
+  - -
+- Task Manager
+  - -
+- Wcpufreq
+  - -
+- Btop++
+  - -
+- Event manager
+  - -
+- Gatotray
+  - -
+- Htop
+  - -
+- pSchedule
+  - -
+- GParted
+  - -
+- Login manager
+  - -
+- Xlock
+  - -
+
+### Setup
+- Puppy Setup
+  - -
+- Package manager (Legacy)
+  - -
+- Package manager (Synaptic)
+  - -
+- PupControl
+  - -
+- Pupswap
+  - -
+- QuickSetup
+  - -
+- SFS-Load
+  - -
+- Set default apps
+  - -
+- CUPS print manager
+  - -
+- Internet connection wizard
+  - -
+- Menu manager
+  - -
+- Touchpad manager
+  - -
+- FrugalPup installers
+  - -
+- Grub2Config bootloader config
+  - -
+- Grub4Dos bootloader config
+  - -
+- Puppy installer
+  - -
+- Remaster Puppy (Classic)
+  - -
+- Remove builtin packages
+  - -
+
+### Utility
+- Diffuse
+  - -
+- GtkHash
+  - -
+- ListDD
+  - -
+- PackIt
+  - -
+- Parcellite
+  - -
+- PeasyDiff
+  - -
+- UExtract
+  - -
+- Urxvt Terminal Control
+  - -
+- Xarchiver
+  - -
+- Xdelta
+  - -
+- nicOS-Utility-Suite
+  - -
+- pCompress
+  - -
+- pupMd5sum
+  - -
+- MoManager
+  - -
+- Grsync
+  - -
+- Pudd
+  - -
+- Pupsave Backup
+  - -
+- Resize personal storage
+  - -
+- pMirror
+  - -
+- Gexec
+  - -
+- LXTerminal
+  - -
+- URxvt
+  - -
+- pRun
+  - -
+
+### Filesystem
+- GdMap
+  - -
+- MMview
+  - -
+- ROX-Filer
+  - -
+- Xfe
+  - -
+- Android MTP
+  - -
+- FileMnt
+  - -
+- Pmount
+  - -
+- PupMTP
+  - -
+- FSearch
+  - -
+- Synapse
+  - -
+- Synapse update
+  - -
+- pFind
+  - -
+- MultiRename
+  - -
+- Partview
+  - -
+
+### Graphic
+- mtPaint
+  - -
+- Viewnior
+  - -
+- Document Scanner
+  - -
+- Gcolor3
+  - -
+- PeasyGlue
+  - -
+- PeasyPrint
+  - -
+- PeasyScale
+  - -
+- PupSnap
+  - -
+- ScreenLiner
+  - -
+- Take a Gif!
+  - -
+- Take a Shot!
+  - -
+
+### Document
+- AbiWord
+  - -
+- CherryTree
+  - -
+- Xournal++
+  - -
+- Xpad
+  - -
+- ReText
+  - -
+- Geany
+  - -
+- L3afpad
+  - -
+- qpdfview
+  - -
+- DocuPrint
+  - -
+- Pdict
+  - -
+- PeasyPDF
+  - -
+- mdview
+  - -
+- puppyPDF
+  - -
+
+### Business
+- ExpenseTracker
+  - -
+- Gnumeric
+  - -
+- Calculator
+  - -
+- gMeasures
+  - -
+
+### Personal
+
+### Network
+- Google Chrome
+  - -
+- My traceroute
+  - -
+- PeasyPort
+  - -
+- Samba Simple Management
+  - -
+- YASSM Samba share mounter
+  - -
+- Firewall Setup
+  - -
+- PureFTPd
+  - -
+
+### Internet
+- gFTP
+  - -
+- Browsers
+  - -
+- Firefox ESR
+  - -
+- Firefox ESR (run as spot)
+  - -
+- Google Chrome
+  - -
+- TLDR Pages
+  - -
+- WeeChat
+  - -
+- Claws Mail
+  - -
+- PMirrorget
+  - -
+- Transmission
+  - -
+- uGet
+  - -
+- PuTTY SSH Client
+  - -
+- Pup-Advert-Blocker
+  - -
+
+### Multimedia
+- DeaDBeeF
+  - -
+- Simple GTK Radio
+  - -
+- Celluloid
+  - -
+- EasyTAG
+  - -
+- QWinFF
+  - -
+- SMPlayer
+  - -
+- SimpleScreenRecorder
+  - -
+- mhWaveEdit
+  - -
+- mpv
+  - -
+- PulseAudio Volume Control
+  - -
+- guvcview
+  - -
+- CD/DVD burner
+  - -
+- ISOMaster
+  - -
+- Pburn
+  - -
+
+### Fun
+- Hexalate
+  - -
+- Simsu
+  - -
+- Solitaire
+  - -
+- gPlanarity
+  - -
+- PicPuz
+  - -
+- Rubix
+  - -
+- iQPuzzle
+  - -
+
+### Help
+
+### Leave
