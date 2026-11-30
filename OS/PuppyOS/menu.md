@@ -5,13 +5,17 @@
 
 ### Desktop
 - Display Control
-- - change screen  brightness and more types of color schemes (actually nide)
+  - change screen  brightness and more types of color schemes (actually nide)
 - Display Layout (ARandR)
 - -
 - Display Settings
   - -
 - JWMdesk
   - manage all gui aspects from here
+    - background, Icon themes, mouse themes, fonts, display/screen control
+    - Puppy setup ( Date/Time, Language, Sound system, Internet)
+    - JVM Hotkey (add personal hotkeys)
+    - set personal default apps
   - 
 - JWMdesk Theme Manager
   - -
