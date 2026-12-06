@@ -21,3 +21,8 @@
 > https://runkeeper.com/cms/
 
 > https://spockframework.org/ 
+
+> https://mastodon.social/explore
+
+> https://bsky.app/
+
