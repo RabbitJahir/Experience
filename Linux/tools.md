@@ -7,6 +7,7 @@
 - dmidecode
 - flameshot (screenshots, shift + prtsc)
 - bleachbit (clean linux)
-- meld
+- meld  
 - burpsuite
 - wget ( wget -c download_link, resume any kind of downloads easily)
+- baobab (see space used with gui)

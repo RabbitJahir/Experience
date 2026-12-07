@@ -81,3 +81,6 @@ My experience of linux
 > sudo apt-get dselect-upgrade
 >
 > ```
+
+> # see applications in kali
+> - ls /usr/share/applications/
