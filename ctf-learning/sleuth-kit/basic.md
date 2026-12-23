@@ -24,4 +24,4 @@
 
 > [official sleuth kit wiki](https://wiki.sleuthkit.org/)
 
-> [official docomentation wiki](https://wiki.sleuthkit.org/TSK-Tool-Overview/)
+> [official sleuth kit docomentation wiki](https://wiki.sleuthkit.org/TSK-Tool-Overview/)

@@ -22,3 +22,4 @@
 
 ### edit, draw shapes, underline, mark in pdfs easily
 > https://www.pdfgear.com/
+> https://tools.pdf24.org/en/ ( a website version, with way more things to do in pdfs)

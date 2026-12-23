@@ -4,3 +4,4 @@
 - https://digitalcorpora.org/
 - https://dfirmadness.com/
 - https://letsdefend.io/
+- https://www.hacksplaining.com/

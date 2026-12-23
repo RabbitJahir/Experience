@@ -15,3 +15,7 @@
 > https://www.whitedragonmartialarts.com/snake-strikes-of-choy-li-fut-kung-fu/
 
 > https://www.youtube.com/watch?v=XaMNeIBu2FE
+
+> Zinc-Deficient Diet Causes Imbalance in Zinc Homeostasis and Impaired Autophagy
+
+> Vitamin E
